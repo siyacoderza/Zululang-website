@@ -89,3 +89,70 @@ umsebenzi bingelela(igama)
     bonisa "Sawubona " + igama + "!"
 
 bingelela("Siyabonga")
+
+Isifundo 05: Umbono Omkhulu
+Lesi sifundo sikhuthaza umfundi ukuthi asebenzise uZululang ukwakha izinhlelo zangempela futhi aqhubekele phambili kwezinye izilimi.
+
+Isifundo 06: Izinhlu
+Sifunda ukugcina amaqembu edatha (lists) nokusebenza ngawo.
+
+abangane kuba ["Thandi", "Mandla", "Nkosazana"]
+phinda umngane ku abangane
+    bonisa "Sawubona " + umngane + "!"
+
+Isifundo 07: Izichazimagama
+Sifunda ukugcina idatha nge-key → value (dictionaries).
+
+umuntu kuba {igama: "Siyabonga", iminyaka: 28}
+bonisa umuntu.igama
+
+Isifundo 08: Ukusebenza Namafayela
+f kuba vula("ulwazi.txt", "bhala")
+f.bhala("Sawubona!")
+f.vala()
+
+Isifundo 09: Ukuphatha Amaphutha
+Sifunda ukuphatha amaphutha ukuze uhlelo lungaphumi.
+
+zama
+    x kuba 10 / 0
+uma kukhona iphutha
+    bonisa "Iphutha!"
+
+Isifundo 10: Ama-strings Eziphucukile
+Sifunda ukusebenza ngezintambo ngendlela ephucukile.
+
+igama = "siyabonga".khulu()
+bonisa igama  // SIYABONGA
+
+Isifundo 11: Ama-modules
+Sifunda ukusebenzisa ama-modules ukuhlelela ikhodi.
+
+ngenisa math
+bonisa math.hlanganisa(5, 3)
+
+## Isahluko Sama-Mini Projects
+## Todo App
+## Quiz Game
+## Student Manager
+
+## Uhlu Lwamagama Achazayo (Glossary)
+bonisa → print
+kuba → = (assignment)
+uma → if
+ngenkathi → while
+umsebenzi → function
+buyisa → return
+cela → input
+izinhlu → list
+izichazimagama → dictionary
+vula → open (file)
+... (and more)
+
+Isiphetho Nokuhamba Phambili
+
+## Sawubona Mfundi! Uqede ukufunda le ncwadi. Manje usulungele ukwakha izinhlelo zakho ngeZululang.
+Qhubeka uphokophele — Mhlaba wonke ulindile umcabango wakho!
+Ngiyabonga kakhulu ngokufunda.
+Siyabonga Ngcobo
+2026
