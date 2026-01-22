@@ -63,7 +63,7 @@ Leli bhuku lethula ulimi lokuhlela olubizwa ngokuthi Zululang. Inhloso yalo ukus
 
 Sifunda ukuthi yini uZululang, indlela yokubonisa umbhalo (bonisa), ukusebenzisa iziguquguquki (kuba), kanye nezibalo ezilula.
 
-```zululang
+zululang
 bonisa "Sawubona Mhlaba!"
 
 ## isifundo 02
@@ -93,20 +93,20 @@ bingelela("Siyabonga")
 Isifundo 05: Umbono Omkhulu
 Lesi sifundo sikhuthaza umfundi ukuthi asebenzise uZululang ukwakha izinhlelo zangempela futhi aqhubekele phambili kwezinye izilimi.
 
-Isifundo 06: Izinhlu
+## Isifundo 06: Izinhlu
 Sifunda ukugcina amaqembu edatha (lists) nokusebenza ngawo.
 
 abangane kuba ["Thandi", "Mandla", "Nkosazana"]
 phinda umngane ku abangane
     bonisa "Sawubona " + umngane + "!"
 
-Isifundo 07: Izichazimagama
+## Isifundo 07: Izichazimagama
 Sifunda ukugcina idatha nge-key → value (dictionaries).
 
 umuntu kuba {igama: "Siyabonga", iminyaka: 28}
 bonisa umuntu.igama
 
-Isifundo 08: Ukusebenza Namafayela
+## Isifundo 08: Ukusebenza Namafayela
 f kuba vula("ulwazi.txt", "bhala")
 f.bhala("Sawubona!")
 f.vala()
@@ -119,13 +119,13 @@ zama
 uma kukhona iphutha
     bonisa "Iphutha!"
 
-Isifundo 10: Ama-strings Eziphucukile
+## Isifundo 10: Ama-strings Eziphucukile
 Sifunda ukusebenza ngezintambo ngendlela ephucukile.
 
 igama = "siyabonga".khulu()
 bonisa igama  // SIYABONGA
 
-Isifundo 11: Ama-modules
+## Isifundo 11: Ama-modules
 Sifunda ukusebenzisa ama-modules ukuhlelela ikhodi.
 
 ngenisa math
